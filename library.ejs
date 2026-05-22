@@ -1,0 +1,11 @@
+<header class="topbar">
+  <a class="brand" href="/"> <span class="brand-mark">◆</span> Library Legends</a>
+  <nav>
+    <a href="/cards">Kartlar</a>
+    <a href="/libraries">Kütüphaneler</a>
+    <a href="/leaderboard">Sıralama</a>
+    <a href="/ifla100">IFLA 100</a>
+    <% if(user){ %><a href="/dashboard">Panel</a><a href="/logout">Çıkış</a><% } else { %><a href="/login">Giriş</a><% } %>
+  </nav>
+</header>
+<% if (typeof flash !== 'undefined' && flash) { %><div class="flash <%= flash.type %>"><%= flash.msg %></div><% } %>

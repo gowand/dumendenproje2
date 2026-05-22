@@ -1,0 +1,56 @@
+[
+  {
+    "id": "adiyaman-il",
+    "name": "Adıyaman İl Halk Kütüphanesi",
+    "city": "Adıyaman",
+    "district": "Merkez",
+    "slug": "adiyaman-il",
+    "banner": "Bilginin merkezi",
+    "logo": "📚"
+  },
+  {
+    "id": "gerger",
+    "name": "Gerger İlçe Halk Kütüphanesi",
+    "city": "Adıyaman",
+    "district": "Gerger",
+    "slug": "gerger",
+    "banner": "Kral Samos’un izinde okuma yolculuğu",
+    "logo": "👑"
+  },
+  {
+    "id": "sincik",
+    "name": "Sincik İlçe Halk Kütüphanesi",
+    "city": "Adıyaman",
+    "district": "Sincik",
+    "slug": "sincik",
+    "banner": "Tümülüslerden köprülere kültür kartları",
+    "logo": "🗿"
+  },
+  {
+    "id": "kahta",
+    "name": "Kahta İlçe Halk Kütüphanesi",
+    "city": "Adıyaman",
+    "district": "Kahta",
+    "slug": "kahta",
+    "banner": "Nemrut’un gölgesinde efsanevi koleksiyon",
+    "logo": "⛰️"
+  },
+  {
+    "id": "samsat",
+    "name": "Samsat İlçe Halk Kütüphanesi",
+    "city": "Adıyaman",
+    "district": "Samsat",
+    "slug": "samsat",
+    "banner": "Eski Samsat’ın hafızası",
+    "logo": "🏰"
+  },
+  {
+    "id": "celikhan",
+    "name": "Çelikhan İlçe Halk Kütüphanesi",
+    "city": "Adıyaman",
+    "district": "Çelikhan",
+    "slug": "celikhan",
+    "banner": "Yüzen Adalar’ın sakin bilgeliği",
+    "logo": "🏝️"
+  }
+]

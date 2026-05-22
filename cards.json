@@ -1,0 +1,82 @@
+[
+  {
+    "id": "b-nemrut",
+    "libraryId": "kahta",
+    "title": "Nemrut ve Kommagene Tarihi",
+    "author": "Demo Yazar",
+    "category": "Tarih",
+    "point": 50,
+    "isSpecial": true,
+    "description": "Nemrut ve Kommagene mirası üzerine özel kitap."
+  },
+  {
+    "id": "b-kommagene",
+    "libraryId": "gerger",
+    "title": "Kommagene Krallığı",
+    "author": "Demo Yazar",
+    "category": "Tarih",
+    "point": 60,
+    "isSpecial": true,
+    "description": "Kral Samos ve Kommagene bağlantılı özel kitap."
+  },
+  {
+    "id": "b-adiyaman",
+    "libraryId": "adiyaman-il",
+    "title": "Adıyaman Kültür Atlası",
+    "author": "Demo Yazar",
+    "category": "Kültür",
+    "point": 35,
+    "isSpecial": true,
+    "description": "Adıyaman kültürel mirası."
+  },
+  {
+    "id": "b-cendere",
+    "libraryId": "sincik",
+    "title": "Cendere Köprüsü ve Roma Mirası",
+    "author": "Demo Yazar",
+    "category": "Tarih",
+    "point": 40,
+    "isSpecial": true,
+    "description": "Cendere ve bölgesel tarih."
+  },
+  {
+    "id": "b-samsat",
+    "libraryId": "samsat",
+    "title": "Eski Samsat Kalesi",
+    "author": "Demo Yazar",
+    "category": "Tarih",
+    "point": 35,
+    "isSpecial": true,
+    "description": "Samsat kalesi ve hafıza."
+  },
+  {
+    "id": "b-celikhan",
+    "libraryId": "celikhan",
+    "title": "Çelikhan Yüzen Adalar",
+    "author": "Demo Yazar",
+    "category": "Doğa",
+    "point": 35,
+    "isSpecial": true,
+    "description": "Yüzen Adalar üzerine özel eser."
+  },
+  {
+    "id": "b-roman",
+    "libraryId": "gerger",
+    "title": "Gençler İçin Roman Seçkisi",
+    "author": "Çeşitli",
+    "category": "Roman",
+    "point": 10,
+    "isSpecial": false,
+    "description": "Normal ödünç kitabı."
+  },
+  {
+    "id": "b-bilim",
+    "libraryId": "kahta",
+    "title": "Bilim ve Keşif",
+    "author": "Çeşitli",
+    "category": "Bilim",
+    "point": 15,
+    "isSpecial": false,
+    "description": "Normal ödünç kitabı."
+  }
+]

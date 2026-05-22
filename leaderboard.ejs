@@ -1,0 +1,25 @@
+<% const st = me ? eligible(me, card) : {ok:false, remainingBooks:card.requiredBooks, remainingPoints:card.requiredPoints, remainingLevel:card.requiredLevel, missingBooks:card.requiredSpecialBookIds||[]}; const opened = collections && collections.some(x=>x.cardId===card.id); %>
+<div class="game-card <%= opened ? 'opened' : 'locked' %>" style="--front:<%= card.frontGradient || 'linear-gradient(135deg,#1e293b,#334155)' %>">
+  <div class="card-inner">
+    <div class="card-back"><div class="back-symbol">LL</div><small>Kütüphane Efsaneleri</small></div>
+    <div class="card-front">
+      <div class="rarity"><%= card.rarity %></div>
+      <div class="icon"><%= card.icon %></div>
+      <h3><%= card.title %></h3>
+      <p class="element"><%= card.element %> • <%= card.district %></p>
+      <p class="lore"><%= card.lore %></p>
+      <div class="stats"><span>⚔ <%= card.attack %></span><span>🛡 <%= card.defense %></span><span>✦ <%= card.power %></span></div>
+      <% if(opened){ %><b class="status ok">Açıldı</b><% } else { %><b class="status lock">Kilitli</b><% } %>
+      <% if(me && !opened){ %>
+        <div class="reqs">
+          <span><%= st.remainingBooks %> kitap kaldı</span>
+          <span><%= st.remainingPoints %> puan kaldı</span>
+          <span>Level: <%= card.requiredLevel %></span>
+          <% if(st.missingBooks.length){ %><span>Özel kitap şartı var</span><% } %>
+        </div>
+      <% } else if(!me){ %>
+        <div class="reqs"><span><%= card.requiredBooks %> kitap</span><span><%= card.requiredPoints %> puan</span><span>Level <%= card.requiredLevel %></span></div>
+      <% } %>
+    </div>
+  </div>
+</div>

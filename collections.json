@@ -1,0 +1,29 @@
+[
+  {
+    "id": "29005c9d-b1e6-43fd-8f3a-b1b94b17a3cd",
+    "userId": "u-zeynep",
+    "libraryId": "gerger",
+    "bookId": "b-kommagene",
+    "point": 60,
+    "qr": "DEMO-ZEYNEP-1",
+    "createdAt": "2026-05-22T06:14:38.003Z"
+  },
+  {
+    "id": "de610f8e-32e0-4f4b-8275-ca208ff6b8e1",
+    "userId": "u-zeynep",
+    "libraryId": "kahta",
+    "bookId": "b-nemrut",
+    "point": 50,
+    "qr": "DEMO-ZEYNEP-2",
+    "createdAt": "2026-05-22T06:14:38.004Z"
+  },
+  {
+    "id": "116eb046-9983-4f3e-913f-ceaa1c10233b",
+    "userId": "u-mehmet",
+    "libraryId": "sincik",
+    "bookId": "b-cendere",
+    "point": 40,
+    "qr": "DEMO-MEHMET-1",
+    "createdAt": "2026-05-22T06:14:38.004Z"
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "2dc9998c-4e1e-4062-b8ad-b5fbf6016e20",
+    "userId": "u-zeynep",
+    "text": "Kral Samos Kartı kartı açıldı!",
+    "createdAt": "2026-05-22T06:14:38.012Z",
+    "read": false
+  },
+  {
+    "id": "f9221bc3-857b-44c9-a0cf-4ea30205dbc5",
+    "userId": "u-zeynep",
+    "text": "Kımıl Dağı Kartı kartı açıldı!",
+    "createdAt": "2026-05-22T06:14:38.012Z",
+    "read": false
+  },
+  {
+    "id": "3ee68c91-f2c2-4721-b37f-7ec0e0f4fc49",
+    "userId": "u-zeynep",
+    "text": "Karakuş Tümülüsü Kartı kartı açıldı!",
+    "createdAt": "2026-05-22T06:14:38.012Z",
+    "read": false
+  },
+  {
+    "id": "831faac0-8ea0-4a61-b10f-b81408891fe6",
+    "userId": "u-zeynep",
+    "text": "Arsemia Kartı kartı açıldı!",
+    "createdAt": "2026-05-22T06:14:38.012Z",
+    "read": false
+  },
+  {
+    "id": "a2a846b4-20b4-459a-8c83-479f8c3d4e27",
+    "userId": "u-zeynep",
+    "text": "Kahta Kalesi Kartı kartı açıldı!",
+    "createdAt": "2026-05-22T06:14:38.012Z",
+    "read": false
+  },
+  {
+    "id": "321a5a79-b0f6-4eb4-b412-8e0ec81261b9",
+    "userId": "u-mehmet",
+    "text": "Kımıl Dağı Kartı kartı açıldı!",
+    "createdAt": "2026-05-22T06:14:38.014Z",
+    "read": false
+  },
+  {
+    "id": "140969ed-71e4-4cd0-831d-a8ea34298e50",
+    "userId": "u-mehmet",
+    "text": "Kahta Kalesi Kartı kartı açıldı!",
+    "createdAt": "2026-05-22T06:14:38.015Z",
+    "read": false
+  }
+]

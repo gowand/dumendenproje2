@@ -1,0 +1,20 @@
+{
+  "name": "library-legends-render-final",
+  "version": "1.0.0",
+  "description": "Library Legends Turkiye - Render ready demo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "ejs": "^3.1.10",
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "qrcode": "^1.5.4",
+    "uuid": "^10.0.0"
+  }
+}

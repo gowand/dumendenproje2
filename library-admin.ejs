@@ -1,0 +1,6 @@
+<!doctype html><html><head><%- include('partials/head',{title:'Library Legends Türkiye'}) %></head><body><%- include('partials/header') %>
+<section class="hero"><div><p class="badge">Kütüphane + Oyun + Kültürel Miras</p><h1>Kitap ödünç al, puan kazan, Adıyaman’ın efsane kartlarını aç.</h1><p>Kütüphaneler TC ile ödünç işlemini işler. Kullanıcılar kitap, puan, level ve özel kitap şartlarını tamamlayarak kart koleksiyonu oluşturur.</p><a class="btn" href="/login">Demoya gir</a></div><div class="hero-card">☀️<b>Nemrut Dağı</b><span>Mythic Kart</span></div></section>
+<section><h2>Kütüphaneler</h2><div class="grid small"><% libraries.forEach(l=>{ %><a class="tile" href="/library/<%= l.slug %>"><b><%= l.logo %> <%= l.name %></b><span><%= l.banner %></span></a><% }) %></div></section>
+<section><h2>Öne çıkan kartlar</h2><div class="cards"><% cards.slice(0,6).forEach(card=>{ %><%- include('partials/card',{card,me:null,collections:[],eligible}) %><% }) %></div></section>
+<section><h2>Liderler</h2><div class="panel"><% leaders.forEach((u,i)=>{ %><p><b>#<%= i+1 %> <%= u.name %></b> — <%= u.totalBooks %> kitap / <%= u.points %> puan / Level <%= u.level %></p><% }) %></div></section>
+</body></html>

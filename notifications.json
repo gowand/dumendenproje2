@@ -1,0 +1,44 @@
+[
+  {
+    "id": "d6e3e1e0-15c4-4b8b-9ba4-a710b155052c",
+    "userId": "u-zeynep",
+    "cardId": "c-samos",
+    "openedAt": "2026-05-22T06:14:38.012Z"
+  },
+  {
+    "id": "e2f9c103-b8d4-49f3-9cb9-2a475af87da9",
+    "userId": "u-zeynep",
+    "cardId": "c-kimil",
+    "openedAt": "2026-05-22T06:14:38.012Z"
+  },
+  {
+    "id": "4099f7ee-78e1-45cb-8b5f-74a991e9438f",
+    "userId": "u-zeynep",
+    "cardId": "c-karakus",
+    "openedAt": "2026-05-22T06:14:38.012Z"
+  },
+  {
+    "id": "8312992a-fd45-448a-bb1a-3f5ec2094142",
+    "userId": "u-zeynep",
+    "cardId": "c-arsemia",
+    "openedAt": "2026-05-22T06:14:38.012Z"
+  },
+  {
+    "id": "f40816be-7547-426e-95c9-d6dbada97af0",
+    "userId": "u-zeynep",
+    "cardId": "c-kahta-kalesi",
+    "openedAt": "2026-05-22T06:14:38.012Z"
+  },
+  {
+    "id": "ccd6b81d-045e-47e5-ae05-f4e7518b301f",
+    "userId": "u-mehmet",
+    "cardId": "c-kimil",
+    "openedAt": "2026-05-22T06:14:38.014Z"
+  },
+  {
+    "id": "ec821512-253c-47f1-b390-941d14d59cd3",
+    "userId": "u-mehmet",
+    "cardId": "c-kahta-kalesi",
+    "openedAt": "2026-05-22T06:14:38.015Z"
+  }
+]

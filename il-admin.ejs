@@ -1,0 +1,1 @@
+<!doctype html><html><head><%- include('partials/head',{title:'Kartlar'}) %></head><body><%- include('partials/header') %><main><h1>Kart Koleksiyonu</h1><div class="cards"><% cards.forEach(card=>{ %><%- include('partials/card',{card,me,collections,eligible}) %><% }) %></div></main></body></html>

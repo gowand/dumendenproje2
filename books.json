@@ -1,0 +1,119 @@
+[
+  {
+    "id": "u-admin",
+    "name": "Süper Admin",
+    "email": "admin@ktb.gov.tr",
+    "passwordHash": "$2a$10$jJOkenCcc06bOXy6G9.z9ePjU7epkzaxheCF5IO5l4LAZmRGhgLqS",
+    "role": "SUPER_ADMIN",
+    "tc": "00000000000",
+    "points": 0,
+    "level": 1,
+    "totalBooks": 0
+  },
+  {
+    "id": "u-il",
+    "name": "Adıyaman İl Admin",
+    "email": "iladmin@ktb.gov.tr",
+    "passwordHash": "$2a$10$Ho45U47zhLMSSDewFMB6i.SHt/78owxUeUKH22uUsBnIIcLxVKutu",
+    "role": "IL_ADMIN",
+    "tc": "11111111111",
+    "points": 0,
+    "level": 1,
+    "totalBooks": 0,
+    "city": "Adıyaman",
+    "libraryId": "adiyaman-il"
+  },
+  {
+    "id": "u-gerger",
+    "name": "Gerger Kütüphane Admin",
+    "email": "gerger@ktb.gov.tr",
+    "passwordHash": "$2a$10$SBeQorDkHdTA.hSoF0NfWed2VRMIfykoOtKwhbFDJj1DUPjzcLm66",
+    "role": "LIBRARY_ADMIN",
+    "tc": "22222222222",
+    "points": 0,
+    "level": 1,
+    "totalBooks": 0,
+    "libraryId": "gerger"
+  },
+  {
+    "id": "u-sincik",
+    "name": "Sincik Kütüphane Admin",
+    "email": "sincik@ktb.gov.tr",
+    "passwordHash": "$2a$10$RfBoWCOmpTXY6sWkKehd2ufVdyoTIH/rbjugKfc9ND1rUhlIWeyra",
+    "role": "LIBRARY_ADMIN",
+    "tc": "33333333333",
+    "points": 0,
+    "level": 1,
+    "totalBooks": 0,
+    "libraryId": "sincik"
+  },
+  {
+    "id": "u-kahta",
+    "name": "Kahta Kütüphane Admin",
+    "email": "kahta@ktb.gov.tr",
+    "passwordHash": "$2a$10$Yr4d.p.iAzJgWigqKXDAa.wO9hAlTBwwTXbWDF4Uthn2TBY1g6jve",
+    "role": "LIBRARY_ADMIN",
+    "tc": "44444444444",
+    "points": 0,
+    "level": 1,
+    "totalBooks": 0,
+    "libraryId": "kahta"
+  },
+  {
+    "id": "u-samsat",
+    "name": "Samsat Kütüphane Admin",
+    "email": "samsat@ktb.gov.tr",
+    "passwordHash": "$2a$10$Jz57/JBvZRypAEpiPO5/bu6nTRR9fOZWs2FIRWw4R4uxn3MdEeE4O",
+    "role": "LIBRARY_ADMIN",
+    "tc": "55555555555",
+    "points": 0,
+    "level": 1,
+    "totalBooks": 0,
+    "libraryId": "samsat"
+  },
+  {
+    "id": "u-celikhan",
+    "name": "Çelikhan Kütüphane Admin",
+    "email": "celikhan@ktb.gov.tr",
+    "passwordHash": "$2a$10$nfdZ0Mp8vfYCi1.ANYoatuthL.X3tTAoOuG5VRCqvLAdtjBlQ9hRe",
+    "role": "LIBRARY_ADMIN",
+    "tc": "66666666666",
+    "points": 0,
+    "level": 1,
+    "totalBooks": 0,
+    "libraryId": "celikhan"
+  },
+  {
+    "id": "u-zeynep",
+    "name": "Zeynep Kaya",
+    "email": "zeynep@example.com",
+    "passwordHash": "$2a$10$ChP7xyDBA4m9f/myJq47q.LkrUQpDdDEdjkvVSNSfS7tUVpz7NEyW",
+    "role": "USER",
+    "tc": "12345678901",
+    "points": 1150,
+    "level": 8,
+    "totalBooks": 220
+  },
+  {
+    "id": "u-ali",
+    "name": "Ali Demir",
+    "email": "ali@example.com",
+    "passwordHash": "$2a$10$cLdyrStXM9ka/ll7FZXX3up75x0ylnsabd/iIm8zD4A5hqg0q9JPK",
+    "role": "USER",
+    "tc": "12345678902",
+    "points": 90,
+    "level": 1,
+    "totalBooks": 18
+  },
+  {
+    "id": "u-mehmet",
+    "name": "Mehmet Yılmaz",
+    "email": "mehmet@example.com",
+    "passwordHash": "$2a$10$yeqoNmNE7GnWybKPxQfy1OaS/ObSFbzzAtj3HNb0WcKW8n8Vm5vX2",
+    "role": "USER",
+    "tc": "12345678903",
+    "points": 420,
+    "level": 3,
+    "totalBooks": 75
+  }
+]
